@@ -1,13 +1,4 @@
-Required Notice: Copyright (c) 2024-2026 Tobias (GitHub: RaptorSDS) - https://github.com/RaptorSDS/KL200
-
-Ersteller / Author: Tobias (RaptorSDS).
-DE: Nutzung, Weitergabe und Änderung sind nur für nicht-kommerzielle Zwecke erlaubt und nur mit
-Nennung des Erstellers (diese "Required Notice" muss erhalten bleiben). Verbindlich ist der
-englische Lizenztext unten.
-EN: Use, sharing and modification are allowed for noncommercial purposes only and only with
-credit to the author (this "Required Notice" must be kept). The license text below is binding.
-Der Ordner "from XKC" enthält Unterlagen des Herstellers XKC und fällt nicht unter diese Lizenz.
-The folder "from XKC" contains documents by the manufacturer XKC and is not covered by this license.
+Required Notice: Copyright (c) 2024-2026 Tobias Baumann (https://github.com/RaptorSDS/KL200)
 
 # PolyForm Noncommercial License 1.0.0
 
